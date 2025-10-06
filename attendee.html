@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendee - 2-Person Video Call</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Attendee - Video Call (ID: 9345)</h1>
+
+        <div class="call-controls">
+            <button id="readyToAcceptButton">Ready to Accept Call</button>
+            <button id="hangupButton" disabled>Hang Up</button>
+        </div>
+
+        <div class="video-streams">
+            <div class="video-box">
+                <h2>Local Stream</h2>
+                <video id="localVideo" autoplay muted></video>
+            </div>
+            <div class="video-box">
+                <h2>Remote Stream</h2>
+                <video id="remoteVideo" autoplay></video>
+            </div>
+        </div>
+
+        <div id="messages"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
